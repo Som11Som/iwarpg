@@ -1,0 +1,6 @@
+name: MMORPGCore
+version: 1.0
+main: com.niwarpg.mmorpgcore.MMORPGCore
+api-version: 1.21
+description: MMORPG Core Plugin by Maven
+author: niwarpg
